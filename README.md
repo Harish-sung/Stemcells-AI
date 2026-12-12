@@ -14,10 +14,10 @@ All 124 human `SAUL_SEN_MAYO` (MSigDB M45803) genes are excluded prior to featur
 ## Quickstart (CPU Only — No GPU Required)
 ```bash
 pip install -r requirements.txt
-python scripts/01_discovery_qc_senmayo.py
-python scripts/02_loso_cv_models_shap.py
-python scripts/03a_external_scrna_validation.py
-python scripts/03b_external_bulk_validation.py
-python scripts/04_enrichment_and_stats.py
+python 01_discovery_qc_senmayo.py
+python 02_loso_cv_models_shap.py
+python 03a_external_scrna_validation.py
+python 03b_external_bulk_validation.py
+python 04_enrichment_and_stats.py
 ```
 All raw datasets are fetched automatically from public NCBI GEO FTP servers; no large raw data files are stored in this repository.
