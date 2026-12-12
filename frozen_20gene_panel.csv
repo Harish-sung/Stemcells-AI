@@ -1,0 +1,21 @@
+Rank,Gene,Mean_Abs_SHAP,Frozen_SC_LogReg_Weight,Primary_Biological_Axis
+1,CXCL6,0.3715,0.391848,Inflammatory chemokine (IL-17 / TNF)
+2,COL3A1,0.2243,0.561698,ECM / collagen remodeling
+3,TMEM158,0.2199,0.351256,Ras-induced senescence marker
+4,TIMP1,0.2122,0.354126,ECM protease inhibitor / TGFBR3
+5,TFPI2,0.1721,0.463668,ECM remodeling / serine protease inhibitor
+6,PHLDA1,0.127,0.293913,Stress response / apoptosis regulation
+7,TNFAIP3,0.1088,0.175475,Canonical NF-kB / TNF / IL-17 feedback
+8,COL8A1,0.1018,0.294228,ECM / integrin cell surface interaction
+9,WNT5A,0.1007,0.264933,Non-canonical Wnt / NF-kB inflammation
+10,NFKBIA,0.1006,0.204202,Canonical NF-kB / TNF / IL-17 signaling
+11,ITM2B,0.09,0.254737,Cellular stress / protein processing
+12,TSC22D3,0.0897,-0.243589,Anti-inflammatory glucocorticoid mediator
+13,INHBA,0.087,0.16715,Activin A / TGFBR3 signaling
+14,G0S2,0.0818,0.169272,Cell cycle arrest / metabolic switch
+15,SOD2,0.0795,-0.005424,Mitochondrial oxidative stress defense
+16,NAMPT,0.0786,0.107314,NAD+ salvage / NF-kB / NOD-like signaling
+17,TMSB4X,0.0759,0.073408,Actin cytoskeleton / NF-kB modulation
+18,CCDC71L,0.0747,0.101337,Uncharacterized senescence-associated locus
+19,LUM,0.0695,0.30507,ECM proteoglycan / integrin interaction
+20,NEAT1,0.0678,0.378435,Paraspeckle lncRNA / inflammatory stress
