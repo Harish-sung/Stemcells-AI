@@ -271,7 +271,7 @@ def eval_zero_shot(
 
 def save_external_plots(plot_store: dict, out_dir: Path) -> None:
     cohorts = list(plot_store.keys())
-    fig, axes = plt.subplots(len(cohorts), 2, figsize=(11, 4.5 * len(cohorts)), dpi=300)
+    fig, axes = plt.subplots(len(cohorts), 2, figsize=(13.5, 4.8 * len(cohorts)), dpi=300)
     if len(cohorts) == 1:
         axes = np.expand_dims(axes, axis=0)
 
@@ -287,18 +287,18 @@ def save_external_plots(plot_store: dict, out_dir: Path) -> None:
             axes[row_idx, 1].plot(rec, prec, lw=2, label=f"{model_name} (AUPRC={auprc:.3f})")
 
         axes[row_idx, 0].plot([0, 1], [0, 1], "k--", lw=1, alpha=0.6)
-        axes[row_idx, 0].set_title(f"{cohort} — Zero-Shot ROC (UC-MSC -> BM-MSC)")
+        axes[row_idx, 0].set_title(f"{cohort} — Zero-Shot ROC (UC-MSC → BM-MSC)", fontsize=10.5, pad=8)
         axes[row_idx, 0].set_xlabel("False Positive Rate")
         axes[row_idx, 0].set_ylabel("True Positive Rate")
         axes[row_idx, 0].legend(loc="lower right", frameon=True)
 
-        axes[row_idx, 1].set_title(f"{cohort} — Zero-Shot Precision-Recall")
+        axes[row_idx, 1].set_title(f"{cohort} — Zero-Shot Precision-Recall", fontsize=10.5, pad=8)
         axes[row_idx, 1].set_xlabel("Recall")
         axes[row_idx, 1].set_ylabel("Precision")
         axes[row_idx, 1].legend(loc="lower left", frameon=True)
 
-    plt.tight_layout()
-    plt.savefig(out_dir / "step3a_external_validation_roc_pr.png", dpi=300)
+    plt.tight_layout(w_pad=3.2, h_pad=2.4)
+    plt.savefig(out_dir / "step3a_external_validation_roc_pr.png", dpi=300, bbox_inches="tight")
     plt.close(fig)
 
 
